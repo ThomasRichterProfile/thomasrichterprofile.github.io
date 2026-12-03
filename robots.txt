@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomasrichterprofile.github.io/sitemap.xml
